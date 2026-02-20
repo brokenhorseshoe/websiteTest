@@ -1,0 +1,24 @@
+to start code-server
+code-server
+
+to kill it
+ctrl c
+
+see if its running
+ps aux | grep code-server
+
+you see something like 
+u0_a472  22788 ... /data/.../code-server
+the number is the pid (process id)
+
+to kill it replace the 22788 with your PID:
+kill 22788
+
+method 3 force kill
+kill -9 22788
+
+method4 : kill all code-server at once
+pkill code-server
+
+or even:
+pkill -f code-server

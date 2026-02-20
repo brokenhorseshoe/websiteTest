@@ -1,0 +1,26 @@
+go to website folder
+cd ~/websiteTest
+
+start a local web server
+python -m http.server 8000
+
+you will see 
+Serviing HTTP on 0.0.0.0 port 8000....
+
+open the webpage in your browser
+http://127.0.0.1:8000
+or 
+local://localhost:8000
+
+stop the server when done 
+CTRL CTRL
+
+Quick restart Next Time
+cd ~/websiteTest
+python -m http.server 8000
+
+git config --global user.email "brokenhorseshoe@gmail.com"
+
+git@github.com:brokenhorseshoe/websiteTest.git
+
+git remote add origin https://github.com/yourusername/websiteTest.git
